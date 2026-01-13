@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global dark theme background and text */
+body {
+  background-color: #111827; /* dark background */
+  color: #f9fafb;            /* light text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;             /* links inherit light color */
+  text-decoration: none;
+}
+
+a:hover {
+  color: #22c55e;             /* hover accent color */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}

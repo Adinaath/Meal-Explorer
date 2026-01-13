@@ -1,0 +1,39 @@
+.about-page {
+  padding: 30px;
+  color: #f9fafb;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.features h2,
+.about-team h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #22c55e;
+}
+
+.features ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.features li {
+  margin-bottom: 8px;
+}
+
+.about-team p {
+  font-size: 1rem;
+}

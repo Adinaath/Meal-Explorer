@@ -1,0 +1,39 @@
+<div class="meals-page">
+
+  <!-- Search bar -->
+  <div class="search-bar mb-4">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search meals..."
+      [(ngModel)]="searchText"
+      (input)="onSearchChange()"
+    />
+  </div>
+
+  <!-- Loading -->
+  @if (loading) {
+    <p class="text-light text-center mt-4">Loading meals...</p>
+  }
+
+  <!-- No meals -->
+  @if (!loading && meals.length === 0) {
+    <p class="text-light text-center mt-4">No meals found</p>
+  }
+
+  <!-- Meal cards -->
+  @if (!loading && meals.length > 0) {
+  <div class="meal-cards">
+    @for (meal of meals; track meal.idMeal) {
+      <a [routerLink]="['/meals', meal.idMeal]" class="meal-card text-decoration-none">
+        <img [src]="meal.strMealThumb" [alt]="meal.strMeal" />
+        <h3>{{ meal.strMeal }}</h3>
+        <span class="badge">{{ meal.strCategory }}</span>
+      </a>
+    }
+  </div>
+}
+
+
+  
+</div>

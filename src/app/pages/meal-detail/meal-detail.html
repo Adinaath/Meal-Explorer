@@ -1,0 +1,54 @@
+<div class="meal-detail-page">
+
+  <!-- Loading -->
+  @if (loading) {
+    <div class="loading text-light text-center mt-5">
+      Loading meal...
+    </div>
+  }
+
+  <!-- Meal Info -->
+  @if (!loading && meal) {
+    <div class="meal-detail-container">
+
+      <h1 class="meal-title">{{ meal.strMeal }}</h1>
+
+      <img class="meal-image" [src]="meal.strMealThumb" [alt]="meal.strMeal" />
+
+      <div class="meal-meta mb-3">
+        <span class="badge">{{ meal.strCategory }}</span>
+        <span class="badge">{{ meal.strArea }}</span>
+      </div>
+
+      <section class="meal-section">
+        <h2>Instructions</h2>
+        <p>{{ meal.strInstructions }}</p>
+      </section>
+
+      <button
+        class="btn btn-success"
+        (click)="addToFavourites(meal)"
+        [disabled]="isFavourite()"
+      >
+        <i class="bi bi-heart-fill"></i>
+        @if (isFavourite()) { Already in Favourites } @else { Add to Favourites }
+      </button>
+
+      @if (meal.strYoutube) {
+        <a [href]="meal.strYoutube" target="_blank" class="btn btn-custom mt-3">
+          ▶ Watch on YouTube
+        </a>
+      }
+
+    </div>
+  }
+
+  <!-- Meal not found -->
+  @if (!loading && !meal) {
+    <div class="text-light mt-5 text-center">
+      Meal not found!
+    </div>
+  }
+
+</div>
+

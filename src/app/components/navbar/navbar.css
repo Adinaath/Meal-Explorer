@@ -1,0 +1,42 @@
+.custom-navbar {
+  background-color: #121212;
+  padding: 0.8rem 1.5rem;
+}
+
+.navbar-brand {
+  color: #ffb703;
+  font-size: 1.4rem;
+}
+
+.navbar-brand:hover {
+  color: #ffd166;
+}
+
+.nav-link {
+  color: #e0e0e0;
+  margin-left: 0.75rem;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ffb703;
+}
+
+.nav-link.active {
+  color: #ffb703;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.dropdown-menu-dark {
+  background-color: #1e1e1e;
+}
+.dropdown-item {
+  color: #e0e0e0;
+}

@@ -1,0 +1,74 @@
+.meal-detail-page {
+  padding: 20px;
+  color: #f9fafb;
+}
+
+.meal-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #1f2937;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.meal-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.meal-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.meal-meta {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.meal-meta .badge {
+  background-color: #22c55e;
+  color: #111827;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.meal-section {
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.meal-section h2 {
+  margin-bottom: 10px;
+}
+
+.btn-success {
+  display: block;
+  margin: 20px auto 0 auto;
+}
+
+.btn-custom {
+  display: block;
+  margin: 10px auto 0 auto;
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #2563eb;
+}
+
+.loading {
+  font-size: 1.2rem;
+}

@@ -1,0 +1,20 @@
+<div class="categories-page">
+  <h2 class="page-title">Meal Categories</h2>
+
+  @if (categories.length === 0) {
+    <p class="text-light text-center">Loading categories...</p>
+  }
+
+  @if (categories.length > 0) {
+    <div class="categories-grid">
+      @for (category of categories; track category.strCategory) {
+        <div class="category-card" (click)="goToCategory(category.strCategory)">
+          <img [src]="category.strCategoryThumb" [alt]="category.strCategory" />
+          <h3>{{ category.strCategory }}</h3>
+          <p>{{ category.strCategoryDescription | slice:0:80 }}...</p>
+        </div>
+      }
+    </div>
+  }
+</div>
+

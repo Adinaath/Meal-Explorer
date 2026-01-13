@@ -1,0 +1,26 @@
+<div class="favourites-page">
+
+  <h2 class="page-title">My Favourite Meals</h2>
+
+  @if (favourites.length === 0) {
+    <p class="text-light text-center mt-4">No favourite meals yet.</p>
+  }
+
+  @if (favourites.length > 0) {
+    <div class="meal-grid">
+      @for (meal of favourites; track meal.idMeal) {
+        <div class="meal-card">
+          <a [routerLink]="['/meals', meal.idMeal]" class="text-decoration-none">
+            <img [src]="meal.strMealThumb" [alt]="meal.strMeal" />
+            <h3>{{ meal.strMeal }}</h3>
+            <span class="badge">{{ meal.strCategory }}</span>
+          </a>
+          <button class="btn btn-danger btn-sm mt-2" (click)="removeFavourite(meal.idMeal)">
+            Remove
+          </button>
+        </div>
+      }
+    </div>
+  }
+
+</div>
